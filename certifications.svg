@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 400" width="1400" height="400">
+  <defs>
+    <!-- Gradient for cards -->
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0078D4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#005A9E;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="lightBlueGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#50E6FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0078D4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grayGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#CCCCCC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#999999;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="orangeGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFB347;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF8C00;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Shadow filter -->
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="0" dy="2" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge> 
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/> 
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1400" height="400" fill="#F5F5F5"/>
+  
+  <!-- Title -->
+  <text x="700" y="35" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="bold" fill="#0078D4" text-anchor="middle">
+    Microsoft Certification Journey
+  </text>
+  
+  <!-- Timeline line -->
+  <line x1="50" y1="200" x2="1350" y2="200" stroke="#0078D4" stroke-width="3" opacity="0.3"/>
+  
+  <!-- Certification 1: AZ-900 - Feb 2020 - Active (Fundamentals) -->
+  <g transform="translate(30, 80)">
+    <rect x="0" y="0" width="170" height="200" rx="10" fill="url(#lightBlueGradient)" filter="url(#shadow)"/>
+    <circle cx="85" cy="120" r="4" fill="#50E6FF"/>
+    
+    <!-- Icon for Fundamentals -->
+    <circle cx="85" cy="30" r="15" fill="#50E6FF" opacity="0.3"/>
+    <text x="85" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#005A9E" text-anchor="middle">F</text>
+    
+    <!-- Certification Code -->
+    <text x="85" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">AZ-900</text>
+    
+    <!-- Certification Name -->
+    <text x="85" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">Azure</text>
+    <text x="85" y="103" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">Fundamentals</text>
+    
+    <!-- Date -->
+    <text x="85" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">Feb 2020</text>
+    
+    <!-- Status Badge -->
+    <rect x="40" y="160" width="90" height="25" rx="12" fill="#28A745"/>
+    <text x="85" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">✓ Active</text>
+  </g>
+  
+  <!-- Certification 2: DP-203 - May 2021 - Retired (Associate) -->
+  <g transform="translate(220, 80)">
+    <rect x="0" y="0" width="170" height="200" rx="10" fill="url(#grayGradient)" filter="url(#shadow)"/>
+    <circle cx="85" cy="120" r="4" fill="#999999"/>
+    
+    <!-- Icon for Associate -->
+    <rect x="70" y="15" width="30" height="30" rx="5" fill="#999999" opacity="0.3"/>
+    <text x="85" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#666666" text-anchor="middle">A</text>
+    
+    <!-- Certification Code -->
+    <text x="85" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">DP-203</text>
+    
+    <!-- Certification Name -->
+    <text x="85" y="85" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Azure Data</text>
+    <text x="85" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Engineer</text>
+    <text x="85" y="107" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Associate</text>
+    
+    <!-- Date -->
+    <text x="85" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">May 2021</text>
+    
+    <!-- Status Badge -->
+    <rect x="40" y="160" width="90" height="25" rx="12" fill="#666666"/>
+    <text x="85" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">Retired</text>
+  </g>
+  
+  <!-- Certification 3: SC-900 - Oct 2021 - Active (Fundamentals) -->
+  <g transform="translate(410, 80)">
+    <rect x="0" y="0" width="170" height="200" rx="10" fill="url(#lightBlueGradient)" filter="url(#shadow)"/>
+    <circle cx="85" cy="120" r="4" fill="#50E6FF"/>
+    
+    <!-- Icon for Fundamentals -->
+    <circle cx="85" cy="30" r="15" fill="#50E6FF" opacity="0.3"/>
+    <text x="85" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#005A9E" text-anchor="middle">F</text>
+    
+    <!-- Certification Code -->
+    <text x="85" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">SC-900</text>
+    
+    <!-- Certification Name -->
+    <text x="85" y="85" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Security,</text>
+    <text x="85" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Compliance, and</text>
+    <text x="85" y="107" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Identity Fundamentals</text>
+    
+    <!-- Date -->
+    <text x="85" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">Oct 2021</text>
+    
+    <!-- Status Badge -->
+    <rect x="40" y="160" width="90" height="25" rx="12" fill="#28A745"/>
+    <text x="85" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">✓ Active</text>
+  </g>
+  
+  <!-- Certification 4: AZ-104 - March 2022 - Active (Associate) -->
+  <g transform="translate(600, 80)">
+    <rect x="0" y="0" width="170" height="200" rx="10" fill="url(#blueGradient)" filter="url(#shadow)"/>
+    <circle cx="85" cy="120" r="4" fill="#0078D4"/>
+    
+    <!-- Icon for Associate -->
+    <rect x="70" y="15" width="30" height="30" rx="5" fill="#0078D4" opacity="0.3"/>
+    <text x="85" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">A</text>
+    
+    <!-- Certification Code -->
+    <text x="85" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">AZ-104</text>
+    
+    <!-- Certification Name -->
+    <text x="85" y="85" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Azure</text>
+    <text x="85" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Administrator</text>
+    <text x="85" y="107" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Associate</text>
+    
+    <!-- Date -->
+    <text x="85" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">March 2022</text>
+    
+    <!-- Status Badge -->
+    <rect x="40" y="160" width="90" height="25" rx="12" fill="#28A745"/>
+    <text x="85" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">✓ Active</text>
+  </g>
+  
+  <!-- Certification 5: AZ-400 - Jun 2022 - Active (Expert) -->
+  <g transform="translate(790, 80)">
+    <rect x="0" y="0" width="170" height="200" rx="10" fill="url(#blueGradient)" filter="url(#shadow)"/>
+    <circle cx="85" cy="120" r="4" fill="#0078D4"/>
+    
+    <!-- Icon for Expert (Star) -->
+    <polygon points="85,15 90,27 103,27 93,35 97,47 85,39 73,47 77,35 67,27 80,27" fill="#FFD700" opacity="0.9"/>
+    
+    <!-- Certification Code -->
+    <text x="85" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">AZ-400</text>
+    
+    <!-- Certification Name -->
+    <text x="85" y="85" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">DevOps</text>
+    <text x="85" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Engineer</text>
+    <text x="85" y="107" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Expert</text>
+    
+    <!-- Date -->
+    <text x="85" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">Jun 2022</text>
+    
+    <!-- Status Badge -->
+    <rect x="40" y="160" width="90" height="25" rx="12" fill="#28A745"/>
+    <text x="85" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">✓ Active</text>
+  </g>
+  
+  <!-- Certification 6: AI-102 - Dec 2022 - Expired (Associate) -->
+  <g transform="translate(980, 80)">
+    <rect x="0" y="0" width="170" height="200" rx="10" fill="url(#orangeGradient)" filter="url(#shadow)"/>
+    <circle cx="85" cy="120" r="4" fill="#FF8C00"/>
+    
+    <!-- Icon for Associate -->
+    <rect x="70" y="15" width="30" height="30" rx="5" fill="#FF8C00" opacity="0.3"/>
+    <text x="85" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">A</text>
+    
+    <!-- Certification Code -->
+    <text x="85" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">AI-102</text>
+    
+    <!-- Certification Name -->
+    <text x="85" y="85" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Azure AI</text>
+    <text x="85" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Engineer</text>
+    <text x="85" y="107" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Associate</text>
+    
+    <!-- Date -->
+    <text x="85" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">Dec 2022</text>
+    
+    <!-- Status Badge -->
+    <rect x="40" y="160" width="90" height="25" rx="12" fill="#D9534F"/>
+    <text x="85" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">Expired</text>
+  </g>
+  
+  <!-- Certification 7: AZ-500 - Dec 2023 - Active (Associate) -->
+  <g transform="translate(1170, 80)">
+    <rect x="0" y="0" width="170" height="200" rx="10" fill="url(#blueGradient)" filter="url(#shadow)"/>
+    <circle cx="85" cy="120" r="4" fill="#0078D4"/>
+    
+    <!-- Icon for Associate -->
+    <rect x="70" y="15" width="30" height="30" rx="5" fill="#0078D4" opacity="0.3"/>
+    <text x="85" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">A</text>
+    
+    <!-- Certification Code -->
+    <text x="85" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">AZ-500</text>
+    
+    <!-- Certification Name -->
+    <text x="85" y="85" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Azure Security</text>
+    <text x="85" y="96" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Engineer</text>
+    <text x="85" y="107" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">Associate</text>
+    
+    <!-- Date -->
+    <text x="85" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="white" text-anchor="middle">Dec 2023</text>
+    
+    <!-- Status Badge -->
+    <rect x="40" y="160" width="90" height="25" rx="12" fill="#28A745"/>
+    <text x="85" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">✓ Active</text>
+  </g>
+  
+  <!-- Legend -->
+  <g transform="translate(50, 330)">
+    <text x="0" y="0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0078D4">Legend:</text>
+    
+    <!-- Fundamentals -->
+    <circle cx="70" cy="-4" r="8" fill="#50E6FF" opacity="0.5"/>
+    <text x="82" y="0" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333">Fundamentals</text>
+    
+    <!-- Associate -->
+    <rect x="185" y="-12" width="16" height="16" rx="3" fill="#0078D4" opacity="0.5"/>
+    <text x="205" y="0" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333">Associate</text>
+    
+    <!-- Expert -->
+    <polygon points="295,-10 298,-3 306,-3 299,2 302,9 295,4 288,9 291,2 284,-3 292,-3" fill="#FFD700" opacity="0.9"/>
+    <text x="310" y="0" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333">Expert</text>
+  </g>
+  
+  <!-- Footer text -->
+  <text x="700" y="380" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666" text-anchor="middle" opacity="0.7">
+    Journey through Microsoft Azure certifications from 2020 to 2023
+  </text>
+</svg>
